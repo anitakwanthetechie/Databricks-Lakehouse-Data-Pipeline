@@ -1,4 +1,4 @@
-# Toronto Bike Share Lakehouse Pipeline on Databricks
+# Building an End-to-End Lakehouse Data Pipeline Using Databricks
 
 An end-to-end data lakehouse pipeline built in Databricks that ingests Toronto Bike Share ridership data month by month, cleans and fixes it through a **bronze → silver → gold** medallion architecture, and serves the results to an interactive dashboard. The pipeline runs automatically when a new file lands, and it sends alerts if data quality drops.
 
