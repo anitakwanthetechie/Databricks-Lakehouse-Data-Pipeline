@@ -4,7 +4,10 @@ An end-to-end data lakehouse pipeline built in Databricks that ingests Toronto B
 
 Built as the final project for *Big Data Management Systems and Tools* at the University of Waterloo (December 2026).
 
-**Tech stack:** Databricks (Free Edition) · Apache Spark / PySpark · Spark SQL · Delta Lake · Unity Catalog · Databricks Jobs, Alerts and Dashboards
+**Tech stack**
+- **Databricks:** Unity Catalog, Jobs, Alerts, Dashboards
+- **Apache Spark:** PySpark, Spark SQL
+- **Delta Lake**
 
 ---
 
