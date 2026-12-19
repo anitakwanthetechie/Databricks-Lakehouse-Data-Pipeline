@@ -40,8 +40,10 @@ Implemented as the final project for the *Big Data Management Systems and Tools*
   │         bike_silver.station_lookup                           │
   │           station_id → most recent station name              │
   ├──────────────────────────────────────────────────────────────┤
-  │ GOLD    daily_ridership · station_hourly_demand              │
-  │         user_type_patterns · station_net_flow                │
+  │ GOLD    bike_gold.daily_ridership                            │ 
+  │         bike_gold.station_hourly_demand                      │ 
+  │         bike_gold.user_type_patterns                         │
+  │         bike_gold.station_net_flow                           │
   └──────────────────────────────────────────────────────────────┘
                 │
                 ▼
