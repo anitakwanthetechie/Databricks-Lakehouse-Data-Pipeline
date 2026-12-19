@@ -53,7 +53,7 @@ Implemented as the final project for the *Big Data Management Systems and Tools*
 
 All objects live in the `workspace` catalog under five schemas: `bike_raw`, `bike_ops`, `bike_bronze`, `bike_silver` and `bike_gold`.
 
-**Entity Relationship Diagram (ERD)**
+**Entity Relationship Diagram (ERD):**
 
 ![Toronto Bike Share dashboard](docs/images/bike_share_lakehouse_erd.png)
 
