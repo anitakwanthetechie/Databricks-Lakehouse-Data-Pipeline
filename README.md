@@ -83,7 +83,7 @@ All objects live in the `workspace` catalog under five schemas: `bike_raw`, `bik
 
 ## AI/BI Dashboard in Databricks
 
-![Toronto Bike Share dashboard](docs/images/Dashboard - Ridership.png)
+![Toronto Bike Share dashboard](docs/images/Ridership.png)
 
 ---
 
