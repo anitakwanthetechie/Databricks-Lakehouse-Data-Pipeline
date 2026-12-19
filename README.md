@@ -2,7 +2,7 @@
 
 An end-to-end data lakehouse pipeline built in Databricks that ingests Toronto Bike Share ridership data month by month, cleans and fixes it through a **bronze → silver → gold** medallion architecture, and serves the results to an interactive dashboard. The pipeline runs automatically when a new file lands, and it sends alerts if data quality drops.
 
-Built as the final project for *Big Data Management Systems and Tools* at the University of Waterloo (December 2026).
+Built as the final project for *Big Data Management Systems and Tools* course at the University of Waterloo  (December 2026).
 
 **Tech stack**
 - **Databricks:** Unity Catalog, Jobs, Alerts, Dashboards
