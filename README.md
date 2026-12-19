@@ -11,7 +11,7 @@ Implemented as the final project for the *Big Data Management Systems and Tools*
 ## Highlights
 
 - **Incremental loading.** Each run loads only new files. Re-running with no new data adds zero rows to every layer, and loading several months at once gives the same result as loading them one at a time.
-- **Data remediation.** The source data has an error where every trip's *end station name* is a copy of its *start station name*. The pipeline rebuilds the correct names from a station lookup table and fills in more of them as each new month is loaded.
+- **Data cleaning remediation.** Invalid trips are removed.  This includes trips under 60 seconds, over 24 hours, missing an end station ID or end time.  The source data also has an error where every trip's *end station name* is a copy of its *start station name*. The pipeline rebuilds the correct names from a station lookup table and fills in more of them as each new month is loaded.
 - **Event-driven orchestration.** A Databricks job runs on a file-arrival trigger. An if/else task skips every step after ingestion when no new files have arrived.
 - **Monitoring.** A SQL alert sends a notification email when more than 1% of the latest file's rows are dropped between bronze and silver. The automated job also sends an email for each pipeline run, notifiying of success or failure.
 - **Reconciliation.** For every file, bronze rows = silver rows + dropped rows, so no data is lost or duplicated between layers.
@@ -79,4 +79,4 @@ All objects live in the `workspace` catalog under five schemas: `bike_raw`, `bik
 
 **Anita Kwan**, University of Waterloo, Big Data Management Systems and Tools (Group 12)
 
-For the full report, refer to [docs/Big Data Team 12 Project - Building an End-to-End Lakehouse Data Pipeline with Databricks.pdf](docs/Big%20Data%20Team%2012%20Project%20-%20Building%20an%20End-to-End%20Lakehouse%20Data%20Pipeline%20with%20Databricks.pdf).
+For the full report, refer to [Big Data Team 12 Project - Building an End-to-End Lakehouse Data Pipeline with Databricks.pdf](docs/Big%20Data%20Team%2012%20Project%20-%20Building%20an%20End-to-End%20Lakehouse%20Data%20Pipeline%20with%20Databricks.pdf).
