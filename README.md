@@ -92,3 +92,5 @@ All objects live in the `workspace` catalog under five schemas: `bike_raw`, `bik
 **Anita Kwan**, University of Waterloo, Big Data Management Systems and Tools (Group 12)
 
 For the full report, refer to [Big Data Team 12 Project - Building an End-to-End Lakehouse Data Pipeline with Databricks.pdf](docs/Big%20Data%20Team%2012%20Project%20-%20Building%20an%20End-to-End%20Lakehouse%20Data%20Pipeline%20with%20Databricks.pdf).
+
+For the project open discussion, refer to [Project Open Discussion.pdf](docs/Big%20Data%20Team%2012%20Project%20-%20Building%20an%20End-to-End%20Lakehouse%20Data%20Pipeline%20with%20Databricks.pdf).
